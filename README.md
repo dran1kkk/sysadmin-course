@@ -7,8 +7,8 @@
 
 Лекции, лабораторный практикум и методические материалы по дисциплине в одном месте.
 
-[![Сайт](https://img.shields.io/badge/сайт-открыть-004b87?style=for-the-badge&logo=githubpages&logoColor=white)](https://dran1kkk.github.io/asu/)
-[![GitHub Pages](https://img.shields.io/github/deployments/dran1kkk/asu/github-pages?style=for-the-badge&label=pages&logo=github)](https://github.com/dran1kkk/asu/deployments)
+[![Сайт](https://img.shields.io/badge/сайт-открыть-004b87?style=for-the-badge&logo=githubpages&logoColor=white)](https://dran1kkk.github.io/sysadmin-course/)
+[![GitHub Pages](https://img.shields.io/github/deployments/dran1kkk/sysadmin-course/github-pages?style=for-the-badge&label=pages&logo=github)](https://github.com/dran1kkk/sysadmin-course/actions/workflows/pages/pages-build-deployment)
 
 ![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white)
@@ -76,7 +76,7 @@
 ## Структура репозитория
 
 ```text
-asu/
+sysadmin-course/
 ├── index.html                 главная: разделы и трекер
 ├── about.html                 раздел 1: паспорт дисциплины
 ├── lectures.html              раздел 2: список лекций и тренажёр
@@ -97,8 +97,8 @@ asu/
 Сайт статический, поэтому сервер не нужен:
 
 ```bash
-git clone https://github.com/dran1kkk/asu.git
-cd asu
+git clone https://github.com/dran1kkk/sysadmin-course.git
+cd sysadmin-course
 ```
 
 После этого откройте `index.html` в браузере. Если хотите запустить через локальный сервер:
